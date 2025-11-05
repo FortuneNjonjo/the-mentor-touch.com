@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Kufa | Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="logo">THE MENTOR TOUCH</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+<p><a href="upload.html">Upload Files</a> | <a href="download.php">Download Files</a></p>
+</nav>
+<!-- Services Section -->
+<section class="services-section reveal">
+  <h2>Our Core Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="block-animation"></div>
+      <h3>Mentoring</h3>
+      <p>I provide guidance on life's finer points</p>
+    </div>
+    <div class="service-card">
+      <div class="block-animation"></div>
+      <h3>Life coaching</h3>
+      <p>Guidance on things that make life worthwhile</p>
+    </div>
+
+    <!-- Make this entire card clickable -->
+    <a href="https://www.bing.com/ck/a?!&&p=c5aa150de0da761680b357e1910732d57c70ac7ab1f5c8d7a2b21036eb38c4b7JmltdHM9MTc2MjEyODAwMA&ptn=3&ver=2&hsh=4&fclid=01b1623e-ba0e-6ee2-0e88-74a7bb346f7f&psq=cambridge+support+hub&u=a1aHR0cHM6Ly93d3cuY2FtYnJpZGdlaW50ZXJuYXRpb25hbC5vcmcvc3VwcG9ydC1hbmQtdHJhaW5pbmctZm9yLXNjaG9vbHMvc3VwcG9ydC1mb3ItdGVhY2hlcnMvc2Nob29sLXN1cHBvcnQtaHViLw" target="_blank" class="service-card-link">
+      <div class="service-card">
+        <div class="block-animation"></div>
+        <h3>Event management</h3>
+        <p>Adding life,voice and colour to all your most precious gatherings.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- Services Cards -->
+<section class="services-section reveal">
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="block-animation"></div>
+      <h3>Photography</h3>
+      <p>Transforming your life moments into eternal images through camera lens.</p>
+    </div>
+    <div class="service-card">
+      <div class="block-animation"></div>
+      <h3>English Language teaching/coaching</h3>
+      <p>For all your English language teaching/coaching.</p>
+    </div>
+    <div class="service-card">
+      <div class="block-animation"></div>
+      <h3>Writing</h3>
+      <p>Presenting my world and your world through writing stories about me,you and us.</p>
+    </div>
+  </div>
+<section id="booking" class="booking-section reveal">
+  <h2>Book a Mentoring Session</h2>
+  <form id="bookingForm">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="subject">Subject:</label>
+    <select id="subject" name="subject" required>
+      <option value="mentoring">Mentoring Session</option>
+    </select>
+
+    <label for="time">Preferred Time:</label>
+    <select id="time" name="time" required>
+      <option value="09:00-10:00">09:00 - 10:00</option>
+      <option value="10:00-11:00">10:00 - 11:00</option>
+      <option value="11:00-12:00">11:00 - 12:00</option>
+      <option value="14:00-15:00">14:00 - 15:00</option>
+      <option value="15:00-16:00">15:00 - 16:00</option>
+    </select>
+
+    <button type="submit" class="btn btn-primary">Book Session</button>
+  </form>
+  <p id="formMessage"></p>
+</section>
+
+<!-- Footer -->
+<footer class="footer reveal">
+  <p>© 2025 Cyberspark Solutions. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

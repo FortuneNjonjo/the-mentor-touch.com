@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Kufa | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="logo">THE MENTOR TOUCH</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+</nav>
+
+<!-- Hero Section with Video -->
+<section class="hero-video-section">
+  <video autoplay muted loop id="heroVideo">
+    <source src="video background.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay">
+    <h1>Delivering Quality whenever, wherever and if ever possible</h1>
+    <p>Making a difference through mentorship and interaction.</p>
+    <a href="services.html#booking" class="btn btn-primary">Book a Session</a>
+
+  </div>
+</section>
+<section class="services-section reveal">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card" data-image="mentoring.jpg">
+      <h3>Mentoring and Coaching</h3>
+      <p>Connect with your life mentor.</p>
+    </div>
+    <div class="service-card" data-image="kuf.jpg">
+      <h3>Creative Arts</h3>
+      <p>Adding life and colour to occasions.</p>
+    </div>
+    <div class="service-card" data-image="kaf.jpg">
+      <h3>The Language Coach</h3>
+      <p>Your Teacher for Success in Exams.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section reveal">
+  <h2>Contact Us</h2>
+  <p>Have questions or want to book a session? Reach out to us!</p>
+
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <p>Email: <a href="mailto:josephkufa@gmail.com">josephkufa@gmail.com</a></p>
+    <p>Phone: <a href="tel:+1234567890">+263 772 917 401</a></p>
+    <p>Location: , Mutare, Zimbabwe</p>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="footer reveal">
+  <p>© 2025 Cyberspark Solutions. All rights reserved.</p>
+  <div class="social-links">
+    <a href="https://facebook.com/joseph.kufa/"><img src="facebook logo_icon.png" alt="Facebook"></a>
+    <a href="https://twitter.com/joseph_kufa/"><img src="twitter logo_icon.png" alt="Twitter"></a>
+   <a href="https://whatsapp.com/+263772917401/" target="_blank">
+    <img src="whatsapp_icon.png" alt="Whatsapp">
+  </a>
+    <a href="https://instagram.com/josephkufa/"><img src="instagram logo__icon.png" alt="Instagram"></a>
+  <a href="https://tiktok.com/josephkufa/"><img src="tiktok_icon.png" alt="Tiktok"></a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll('.service-card').forEach(card => {
+    const img = card.getAttribute('data-image');
+    card.style.setProperty('--bg', `url(${img})`);
+  });
+</script>
+
+</body>
+</html>
